@@ -2,25 +2,25 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Replay StudioZ | Upcoming Game</title>
-    <meta name="description" content="🎮 Replay StudioZ is developing an upcoming game! Join our community on Telegram and MAX for exclusive devlogs, early access news, and behind-the-scenes updates before the official release. 🎮 Мы разрабатываем новую игру! Присоединяйся к нашему комьюнити в Telegram и MAX, чтобы следить за разработкой, получать эксклюзивные новости и стать частью истории до официального релиза!">
-    <meta name="keywords" content="Replay StudioZ, game development, new game, game community, game devlog, indie game dev, разработка игр, новое обновление, игровое сообщество, инди разработчик, студия разработки, анонс игры, game update, game news, join game community, game teaser">
-    <meta name="author" content="Replay StudioZ">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lost Space | Upcoming Game</title>
+    <meta name="description" content="🎮 Lost Space is developing an upcoming game! Join our community on Telegram and MAX for exclusive devlogs, early access news, and behind-the-scenes updates before the official release. 🎮 Lost Space разрабатывает новую игру! Присоединяйся к нашему комьюнити в Telegram и MAX, чтобы следить за разработкой, получать эксклюзивные новости и стать частью истории до официального релиза!">
+    <meta name="keywords" content="Lost Space, game development, new game, game community, game devlog, indie game dev, разработка игр, новое обновление, игровое сообщество, инди разработчик, студия разработки, анонс игры, game update, game news, join game community, game teaser">
+    <meta name="author" content="Lost Space">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://replaystudioz.com/">
-    <meta property="og:title" content="Replay StudioZ | Upcoming Game">
-    <meta property="og:description" content="Join the Replay StudioZ community! Exclusive game devlogs, updates, and early access news on Telegram and MAX.">
-    <meta property="og:image" content="https://replaystudioz.com/ReplayStudioZ-Logo-Alternate.png">
-    <meta property="og:site-name" content="Replay StudioZ">
-    <meta property="og:locale" content="ru_RU">
-    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:url" content="https://lostspace.com/">
+    <meta property="og:title" content="Lost Space | Upcoming Game">
+    <meta property="og:description" content="Join the Lost Space community! Exclusive game devlogs, updates, and early access news on Telegram and MAX.">
+    <meta property="og:image" content="ReplayStudioZ-Logo-Alternate.png">
+    <meta property="og:site-name" content="Lost Space">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Replay StudioZ | Upcoming Game">
-    <meta name="twitter:description" content="Join the Replay StudioZ community! Exclusive game devlogs, updates, and early access news on Telegram and MAX.">
-    <meta name="twitter:image" content="https://replaystudioz.com/ReplayStudioZ-Logo-Alternate.png"> 
-    <meta name="theme-color" content="#EE204D">
+    <meta name="twitter:title" content="Lost Space | Upcoming Game">
+    <meta name="twitter:description" content="Join the Lost Space community! Exclusive game devlogs, updates, and early access news on Telegram and MAX.">
+    <meta name="twitter:image" content="ReplayStudioZ-Logo-Alternate.png"> 
+    <meta name="theme-color" content="#0a0a2e">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="icon" type="image/png" href="ReplayStudioZ-Logo.png">
@@ -34,717 +34,1554 @@
             box-sizing: border-box;
         }
 
-        body, html {
+        html {
+            scroll-behavior: smooth;
+            scrollbar-width: thin;
+            scrollbar-color: #99ccff transparent;
+        }
+
+        /* ===== КАСТОМНЫЙ СКРОЛЛБАР ===== */
+        html::-webkit-scrollbar,
+        body::-webkit-scrollbar,
+        ::-webkit-scrollbar {
+            width: 16px;
+            background: transparent;
+        }
+
+        html::-webkit-scrollbar-track,
+        body::-webkit-scrollbar-track,
+        ::-webkit-scrollbar-track {
+            background: transparent;
+            border: none;
+        }
+
+        html::-webkit-scrollbar-thumb,
+        body::-webkit-scrollbar-thumb,
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #99ccff 0%, #e6ccff 50%, #99ccff 100%);
+            border-radius: 999px;
+            border: none;
+            box-shadow: 0 0 14px rgba(153, 204, 255, 0.6), 0 0 30px rgba(153, 204, 255, 0.3);
+            min-height: 50px;
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        html::-webkit-scrollbar-thumb:hover,
+        body::-webkit-scrollbar-thumb:hover,
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #aaddff 0%, #ffccff 50%, #aaddff 100%);
+            box-shadow: 0 0 22px rgba(153, 204, 255, 0.9), 0 0 44px rgba(153, 204, 255, 0.5);
+        }
+
+        html::-webkit-scrollbar-thumb:active,
+        body::-webkit-scrollbar-thumb:active,
+        ::-webkit-scrollbar-thumb:active {
+            background: linear-gradient(180deg, #ffffff 0%, #aaddff 50%, #ffffff 100%);
+            box-shadow: 0 0 28px rgba(153, 204, 255, 1), 0 0 56px rgba(153, 204, 255, 0.6);
+        }
+
+        html::-webkit-scrollbar-corner,
+        body::-webkit-scrollbar-corner,
+        ::-webkit-scrollbar-corner {
+            background: transparent;
+        }
+
+        body {
             width: 100%;
             min-height: 100vh;
             overflow-x: hidden;
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #050510;
+            color: #fff;
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            cursor: default;
         }
 
-        .aurora-container {
+        /* ===== ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКА С ЕЗДОЙ РОЛИКА ===== */
+        .lang-switch {
+            position: fixed;
+            top: 24px;
+            right: 24px;
+            z-index: 100;
+            display: flex;
+            padding: 4px;
+            border-radius: 14px;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(153, 204, 255, 0.2);
+            transition: border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .lang-switch:hover {
+            border-color: rgba(153, 204, 255, 0.5);
+            box-shadow: 0 0 20px rgba(153, 204, 255, 0.15);
+        }
+
+        .lang-slider {
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            height: calc(100% - 8px);
+            width: calc(50% - 4px);
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgba(153, 204, 255, 0.35), rgba(230, 204, 255, 0.25));
+            box-shadow: 0 0 16px rgba(153, 204, 255, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(153, 204, 255, 0.4);
+            transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.4s ease, box-shadow 0.4s ease;
+            will-change: transform;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .lang-switch[data-active="ru"] .lang-slider {
+            transform: translateX(calc(100% + 0px));
+        }
+
+        .lang-switch[data-active="ru"]:hover .lang-slider {
+            box-shadow: 0 0 22px rgba(230, 204, 255, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+        }
+
+        .lang-btn {
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            padding: 8px 18px;
+            border: none;
+            border-radius: 10px;
+            background: transparent;
+            color: rgba(255, 255, 255, 0.45);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            cursor: pointer;
+            font-family: inherit;
+            transition: color 0.35s ease, text-shadow 0.35s ease;
+            min-width: 52px;
+        }
+
+        .lang-btn:hover {
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .lang-btn.active {
+            color: #fff;
+            text-shadow: 0 0 12px rgba(153, 204, 255, 0.8);
+        }
+
+        /* ===== СВЕЧЕНИЕ КУРСОРА ===== */
+        .cursor-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 5;
+            background: radial-gradient(circle, rgba(153, 204, 255, 0.12) 0%, rgba(153, 204, 255, 0.05) 30%, transparent 70%);
+            transform: translate(-50%, -50%);
+            will-change: transform;
+            mix-blend-mode: screen;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .cursor-glow.active {
+            opacity: 1;
+        }
+
+        /* ===== ФОН ===== */
+        .space-bg {
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
             height: 100%;
-            z-index: -1;
+            z-index: 0;
+            background: radial-gradient(ellipse at 50% 50%, #0a0a2e 0%, #050510 60%, #010108 100%);
             overflow: hidden;
-            background: #FF0000;
-            pointer-events: none;
         }
 
-        .blob {
+        .vignette {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(0, 0, 0, 0.6) 100%);
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0.4;
+            transition: opacity 0.6s ease;
+        }
+
+        .star-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            will-change: transform;
+        }
+
+        .nebula {
             position: absolute;
             border-radius: 50%;
-            filter: blur(60px);
+            filter: blur(100px);
             pointer-events: none;
+            opacity: 0.4;
+            z-index: 0;
+            transition: opacity 1.5s ease;
         }
 
-        .blob-1 {
-            width: 70vw;
-            height: 70vw;
-            background: #FF0000;
-            top: -20vw;
-            left: -20vw;
-            animation: float1 8s ease-in-out infinite alternate;
+        .nebula-1 {
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, #1a1aff 0%, #0a0a5e 50%, transparent 100%);
+            top: -15vw;
+            left: -10vw;
+            animation: nebulaPulse 12s ease-in-out infinite alternate;
         }
 
-        .blob-2 {
-            width: 65vw;
-            height: 65vw;
-            background: #EE204D;
-            bottom: -20vw;
-            right: -20vw;
-            animation: float2 10s ease-in-out infinite alternate;
-        }
-
-        .blob-3 {
+        .nebula-2 {
             width: 50vw;
             height: 50vw;
-            background: #FF0000;
-            top: 30%;
-            left: 40%;
-            animation: float3 12s ease-in-out infinite alternate;
+            background: radial-gradient(circle, #4a00e0 0%, #1a0a3e 50%, transparent 100%);
+            bottom: -10vw;
+            right: -10vw;
+            animation: nebulaPulse 15s ease-in-out infinite alternate-reverse;
         }
 
-        .blob-4 {
-            width: 55vw;
-            height: 55vw;
-            background: #EE204D;
-            top: 10%;
-            right: 10%;
-            animation: float4 9s ease-in-out infinite alternate;
+        .nebula-3 {
+            width: 40vw;
+            height: 40vw;
+            background: radial-gradient(circle, #0066ff 0%, #001a4e 50%, transparent 100%);
+            top: 40%;
+            left: 30%;
+            animation: nebulaPulse 18s ease-in-out infinite alternate;
         }
 
-        @keyframes float1 {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(30vw, 25vh) scale(1.2); }
+        @keyframes nebulaPulse {
+            0% { transform: scale(1); opacity: 0.3; }
+            100% { transform: scale(1.15); opacity: 0.5; }
         }
 
-        @keyframes float2 {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(-25vw, -30vh) scale(1.15); }
-        }
-
-        @keyframes float3 {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(-20vw, 20vh) scale(0.9); }
-        }
-
-        @keyframes float4 {
-            0% { transform: translate(0, 0) scale(1); }
-            100% { transform: translate(-30vw, 35vh) scale(1.1); }
-        }
-
-        .floater {
+        .star {
             position: absolute;
-            width: 100px;
-            height: 100px;
-            z-index: 0;
-            animation: moveXY 9s ease-in-out infinite;
+            border-radius: 50%;
             pointer-events: none;
+            will-change: opacity, transform;
         }
 
-        .rotator {
-            width: 100%;
-            height: 100%;
-            animation: rotateZ 14s ease-in-out infinite;
+        @keyframes twinkle {
+            0%, 100% { opacity: var(--base-opacity); }
+            50% { opacity: calc(var(--base-opacity) * 0.2); }
         }
 
-        .rotator svg {
-            width: 100%;
-            height: 100%;
-            filter: drop-shadow(0 8px 24px rgba(255, 255, 255, 0.2));
-            transition: all 0.3s ease;
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.3); }
         }
 
-        .rotator svg path {
-            transition: fill 0.3s ease, stroke 0.3s ease;
+        /* ===== КОМЕТЫ ===== */
+        .comet {
+            position: fixed;
+            pointer-events: auto;
+            cursor: crosshair;
+            z-index: 20;
+            will-change: transform, opacity;
+            filter: drop-shadow(0 0 10px rgba(153, 204, 255, 0.8));
         }
 
-        @keyframes moveXY {
-            0%, 100% { transform: translate(0, 0); }
-            25% { transform: translate(12px, -18px); }
-            50% { transform: translate(-10px, -28px); }
-            75% { transform: translate(15px, -12px); } 
-        }
-
-        @keyframes rotateZ {
-            0%, 100% { transform: rotate(var(--rot)); }
-            50% { transform: rotate(calc(var(--rot) + 15deg)); }
-        }
-
-        .triangle-left-1 { top: 12%; left: 12%; --rot: -20deg; animation-delay: 0s; }
-        .triangle-left-1 .rotator { animation-delay: -2s; }
-
-        .triangle-left-2 { top: 48%; left: 10%; --rot: 30deg; animation-delay: -3s; }
-        .triangle-left-2 .rotator { animation-delay: -7s; }
-
-        .triangle-left-3 { top: 78%; left: 13%; --rot: -15deg; animation-delay: -5s; }
-        .triangle-left-3 .rotator { animation-delay: -11s; }
-
-        .triangle-right-1 { top: 18%; right: 12%; --rot: 25deg; animation-delay: -1.5s; }
-        .triangle-right-1 .rotator { animation-delay: -4s; }
-
-        .triangle-right-2 { top: 58%; right: 10%; --rot: -28deg; animation-delay: -6s; }
-        .triangle-right-2 .rotator { animation-delay: -9s; }
-
-        .triangle-right-3 { top: 82%; right: 13%; --rot: 18deg; animation-delay: -8s; }
-        .triangle-right-3 .rotator { animation-delay: -13s; }
-
-        .wrapper {
+        .comet-core {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 0%, #99ccff 50%, rgba(153, 204, 255, 0) 100%);
+            box-shadow: 0 0 20px #99ccff, 0 0 40px #99ccff, 0 0 60px rgba(153, 204, 255, 0.5);
             position: relative;
+            z-index: 2;
+        }
+
+        .comet-tail {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 120px;
+            height: 6px;
+            background: linear-gradient(90deg, rgba(153, 204, 255, 0.8) 0%, rgba(153, 204, 255, 0.3) 40%, transparent 100%);
+            border-radius: 3px;
+            transform-origin: left center;
+            transform: translate(0, -50%) rotate(0deg);
             z-index: 1;
-            width: 100%;
+            pointer-events: none;
+            filter: blur(1.5px);
+        }
+
+        .explosion {
+            position: fixed;
+            pointer-events: none;
+            z-index: 30;
+            width: 0;
+            height: 0;
+        }
+
+        .explosion-core {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffffff 0%, #ffddaa 30%, #ff8844 60%, transparent 100%);
+            transform: translate(-50%, -50%);
+            animation: explodeCore 0.6s ease-out forwards;
+            box-shadow: 0 0 30px #ffddaa, 0 0 60px #ff8844;
+        }
+
+        @keyframes explodeCore {
+            0% { width: 20px; height: 20px; opacity: 1; }
+            50% { width: 120px; height: 120px; opacity: 0.9; }
+            100% { width: 180px; height: 180px; opacity: 0; }
+        }
+
+        .explosion-ring {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 221, 170, 0.9);
+            transform: translate(-50%, -50%);
+            animation: explodeRing 0.7s ease-out forwards;
+        }
+
+        @keyframes explodeRing {
+            0% { width: 20px; height: 20px; opacity: 1; border-width: 3px; }
+            100% { width: 200px; height: 200px; opacity: 0; border-width: 0.5px; }
+        }
+
+        .particle {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            animation: particleFly 0.8s ease-out forwards;
+            will-change: transform, opacity;
+        }
+
+        @keyframes particleFly {
+            0% { transform: translate(-50%, -50%) translate(0, 0) scale(1); opacity: 1; }
+            100% { transform: translate(-50%, -50%) translate(var(--px), var(--py)) scale(0); opacity: 0; }
+        }
+
+        /* ===== КОНТЕНТ ===== */
+        .content {
+            position: relative;
+            z-index: 10;
+        }
+
+        .hero {
             min-height: 100vh;
+            min-height: 100svh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+        }
+
+        .hero-title {
+            font-size: clamp(2rem, 8vw, 5rem);
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.1;
+            background: linear-gradient(135deg, #ffffff 0%, #99ccff 50%, #e6ccff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            user-select: none;
+            will-change: transform, opacity;
+            transition: filter 0.5s ease;
+            text-shadow: 0 0 60px rgba(153, 204, 255, 0.15);
+            cursor: default;
+            position: relative;
+            word-break: break-word;
+        }
+
+        .hero-title:hover {
+            filter: brightness(1.25) drop-shadow(0 0 40px rgba(153, 204, 255, 0.6));
+        }
+
+        .hero-subtitle {
+            margin-top: 20px;
+            font-size: clamp(0.75rem, 2.5vw, 1.2rem);
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.5);
+            user-select: none;
+            will-change: transform, opacity;
+            transition: letter-spacing 0.5s ease, color 0.5s ease;
+            cursor: default;
+        }
+
+        .hero-subtitle:hover {
+            letter-spacing: 9px;
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            user-select: none;
+            animation: hintBounce 2s ease-in-out infinite;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .scroll-hint:hover {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .scroll-hint i {
+            font-size: 0.9rem;
+        }
+
+        @keyframes hintBounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.4; }
+            50% { transform: translateX(-50%) translateY(8px); opacity: 0.8; }
+        }
+
+        .about {
+            min-height: 100vh;
+            min-height: 100svh;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 20px;
+            perspective: 1200px;
+            overflow: hidden;
         }
 
-        .glass-card {
-            background: rgba(255, 255, 255, 0.1);
+        .about-card-wrap {
+            max-width: 720px;
+            width: 100%;
+            will-change: transform, opacity;
+            transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .about-card {
+            position: relative;
+            border-radius: 34px;
+            padding: 2px;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease, background 0.5s ease;
+            will-change: transform;
+        }
+
+        .about-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 34px;
+            padding: 1.5px;
+            background: linear-gradient(135deg, rgba(153, 204, 255, 0.35), rgba(230, 204, 255, 0.2));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+            z-index: 3;
+            opacity: 1;
+        }
+
+        .about-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 34px;
+            padding: 1.5px;
+            background: linear-gradient(135deg, #99ccff, #e6ccff, #aaddff, #ffccff, #99ccff);
+            background-size: 300% 300%;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 3;
+        }
+
+        .about-card:hover::after {
+            opacity: 1;
+            animation: borderShiftHover 3s ease infinite;
+        }
+
+        @keyframes borderShiftHover {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .about-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 16px 50px rgba(153, 204, 255, 0.25), 0 0 40px rgba(153, 204, 255, 0.12);
+        }
+
+        .about-card-inner {
+            background: rgba(10, 10, 30, 0.8);
             backdrop-filter: blur(30px);
             -webkit-backdrop-filter: blur(30px);
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
             border-radius: 32px;
-            padding: 16px;
-            max-width: 620px;
-            width: 100%;
-            min-height: 720px;
-            max-height: 90vh;
-            box-shadow: 0 0 48px rgba(255, 255, 255, 0.15), 0 0 0 rgba(255, 255, 255, 0), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-            text-align: center;
-            color: white;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            align-items: center;
-            gap: 20px;
-            transition: border-color 0.4s ease, box-shadow 0.7s ease, transform 0.3s ease;
-        }
-
-        .glass-card:hover {
-            border-color: rgba(255, 255, 255, 0.95);
-            box-shadow: 0 0 48px rgba(255, 255, 255, 0.15), 0 0 40px rgba(255, 255, 255, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.3);
-            transform: translateY(-2px);
-        }
-
-        .header-block {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(30px);
-            -webkit-backdrop-filter: blur(30px);
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
-            border-radius: 20px;
-            padding: 16px;
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 12px 48px rgba(255, 255, 255, 0.15), 0 0 0 rgba(255, 255, 255, 0), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-            transition: border-color 0.4s ease, transform 0.3s ease;
+            padding: 44px 40px;
             position: relative;
             overflow: hidden;
+            cursor: default;
         }
 
-        .header-block:hover {
-            border-color: rgba(255, 255, 255, 0.95);
-            transform: translateY(-2px);
+        .about-card-inner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 30%, rgba(153, 204, 255, 0.08) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 70%, rgba(230, 204, 255, 0.08) 0%, transparent 50%);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
         }
 
-        .header-block::before {
+        .about-card:hover .about-card-inner::before {
+            opacity: 1;
+        }
+
+        .about-card-inner::after {
             content: '';
             position: absolute;
             top: 0;
             left: -100%;
-            width: 60%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-            transform: skewX(-20deg);
-            transition: left 0.6s ease;
-            pointer-events: none;
-        }
-
-        .header-block:hover::before {
-            left: 150%;
-        }
-
-        .header-block h1 {
-            font-size: 2.2rem;
-            font-weight: 700;
-            letter-spacing: -0.5px;
-            margin: 0;
-            user-select: none;
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            -ms-user-select: none;
-            cursor: default;
-            position: relative;
-            z-index: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-        }
-
-        .logo-container {
-            position: relative;
-            width: 40px;
-            height: 40px;
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .header-logo {  
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            transition: transform 0.6s ease;
-        }
-
-        .header-block:hover .header-logo {
-            transform: rotate(175deg);
-        }
-
-        .logo-inner {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
             width: 50%;
-            height: 50%;
-            object-fit: contain;
-            margin-left: 2.5px;
-            margin-bottom: 0.5px;
-        }
-
-        .info-block {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(30px);
-            -webkit-backdrop-filter: blur(30px);
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
-            border-radius: 20px;
-            padding: 16px;
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: stretch;
-            box-shadow: 0 12px 48px rgba(255, 255, 255, 0.15), 0 0 0 rgba(255, 255, 255, 0), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-            transition: border-color 0.4s ease, transform 0.3s ease;
-            flex: 1;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .info-block:hover {
-            border-color: rgba(255, 255, 255, 0.95);
-            transform: translateY(-2px);
-        }
-
-        .info-block::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 60%;
             height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
             transform: skewX(-20deg);
-            transition: left 0.6s ease;
+            transition: left 0.9s ease;
             pointer-events: none;
+            z-index: 2;
         }
 
-        .info-block:hover::before {
+        .about-card:hover .about-card-inner::after {
             left: 150%;
         }
 
-        .info-block p {
-            font-size: 1.1rem;
-            line-height: 1.6;
-            font-weight: 400;
-            color: rgba(255, 255, 255, 0.9);
-            margin: 0 0 16px 0;
+        .about-card p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.85);
+            margin-bottom: 20px;
             text-align: left;
-            user-select: none;
-            -webkit-user-select: none;
-            -moz-user-select: none;
-            -ms-user-select: none;
             cursor: default;
             position: relative;
             z-index: 1;
+            transition: color 0.4s ease, text-shadow 0.4s ease;
         }
 
-        .info-block p:last-child {
+        .about-card p:last-child {
             margin-bottom: 0;
         }
 
-        .buttons-block {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(30px);
-            -webkit-backdrop-filter: blur(30px);
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
-            border-radius: 20px;
-            padding: 16px;
-            width: 100%;
+        .about-card p:hover {
+            color: #fff;
+            text-shadow: 0 0 20px rgba(153, 204, 255, 0.5);
+        }
+
+        .links {
+            min-height: 100vh;
+            min-height: 100svh;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
-            box-shadow: 0 12px 48px rgba(255, 255, 255, 0.15), 0 0 0 rgba(255, 255, 255, 0), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-            transition: border-color 0.4s ease, transform 0.3s ease;
+            padding: 20px;
             position: relative;
             overflow: hidden;
         }
 
-        .buttons-block:hover {
-            border-color: rgba(255, 255, 255, 0.95);
-            transform: translateY(-2px);
-        }
-
-        .buttons-block::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 60%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-            transform: skewX(-20deg);
-            transition: left 0.6s ease;
-            pointer-events: none;
-        }
-
-        .buttons-block:hover::before {
-            left: 150%;
-        }
-
-        .buttons-container {
+        .links-inner {
             display: flex;
-            gap: 16px;
+            flex-direction: column;
+            align-items: center;
             width: 100%;
+            will-change: transform, opacity;
+            transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .links-title {
+            font-size: clamp(1.4rem, 5vw, 2.6rem);
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #ffffff 0%, #99ccff 60%, #e6ccff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1), transform 1s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+            cursor: default;
+        }
+
+        .links-title:hover {
+            filter: brightness(1.2) drop-shadow(0 0 25px rgba(153, 204, 255, 0.5));
+        }
+
+        .links-subtitle {
+            font-size: clamp(0.7rem, 2vw, 1rem);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.4);
+            margin-bottom: 48px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, transform 1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, letter-spacing 0.5s ease, color 0.5s ease;
+            cursor: default;
+        }
+
+        .links-subtitle:hover {
+            letter-spacing: 7px;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .links-panel {
+            width: 100%;
+            max-width: 760px;
+            display: flex;
+            gap: 24px;
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s, transform 1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s;
+        }
+
+        .links.visible .links-title,
+        .links.visible .links-subtitle,
+        .links.visible .links-panel {
+            opacity: 1;
+            transform: translateY(0);
         }
 
         .btn {
             flex: 1;
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(30px);
-            -webkit-backdrop-filter: blur(30px);
-            border: 1.5px solid rgba(255, 255, 255, 0.3);
-            border-radius: 14px;
-            padding: 14px 20px;
-            color: white;
-            font-size: 1.1rem;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            text-align: center;
-            cursor: pointer;
             position: relative;
-            overflow: hidden;
-            transition: border-color 0.4s ease, transform 0.3s ease;
-            user-select: none;
-            -webkit-user-select: none;
-            outline: none;
-            font-family: inherit;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-        }
-
-        .btn:hover {
-            border-color: rgba(255, 255, 255, 0.95);
-            transform: translateY(-2px);
+            gap: 14px;
+            padding: 24px 28px;
+            border-radius: 22px;
+            border: none;
+            color: #fff;
+            font-size: clamp(0.95rem, 2vw, 1.15rem);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            overflow: hidden;
+            font-family: inherit;
+            text-decoration: none;
+            user-select: none;
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.5s ease, background 0.5s ease;
+            will-change: transform;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .btn::before {
             content: '';
             position: absolute;
+            inset: 0;
+            border-radius: 22px;
+            padding: 1.5px;
+            background: linear-gradient(135deg, rgba(153, 204, 255, 0.35), rgba(230, 204, 255, 0.2));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            transition: opacity 0.5s ease;
+            z-index: 3;
+            opacity: 1;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 22px;
+            padding: 1.5px;
+            background: linear-gradient(135deg, #99ccff, #e6ccff, #aaddff, #ffccff, #99ccff);
+            background-size: 300% 300%;
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: 3;
+        }
+
+        .btn-tg::after {
+            background: linear-gradient(135deg, #00bfff, #99ccff, #ffffff, #00bfff, #aaddff);
+            background-size: 300% 300%;
+        }
+
+        .btn-max::after {
+            background: linear-gradient(135deg, #aaddff, #e6ccff, #ffccff, #ffffff, #aaddff);
+            background-size: 300% 300%;
+        }
+
+        .btn:hover::after {
+            opacity: 1;
+            animation: borderShiftHover 3s ease infinite;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 16px 50px rgba(153, 204, 255, 0.25), 0 0 40px rgba(153, 204, 255, 0.12);
+        }
+
+        .btn:active {
+            transform: translateY(-1px) scale(0.99);
+        }
+
+        .btn i {
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+            position: relative;
+            z-index: 4;
+        }
+
+        .btn:hover i {
+            transform: scale(1.15) rotate(-6deg);
+        }
+
+        .btn span {
+            position: relative;
+            z-index: 4;
+        }
+
+        .btn .shine {
+            position: absolute;
             top: 0;
             left: -100%;
-            width: 60%;
+            width: 50%;
             height: 100%;
             background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent);
             transform: skewX(-20deg);
-            transition: left 0.6s ease;
+            transition: left 0.9s ease;
             pointer-events: none;
+            z-index: 2;
         }
 
-        .btn:hover::before {
+        .btn:hover .shine {
             left: 150%;
         }
 
+        .btn-tg:hover {
+            box-shadow: 0 16px 50px rgba(0, 136, 204, 0.35), 0 0 40px rgba(0, 136, 204, 0.2);
+        }
+
+        .btn-max:hover {
+            box-shadow: 0 16px 50px rgba(153, 102, 255, 0.35), 0 0 40px rgba(153, 102, 255, 0.2);
+        }
+
+        .btn .float-dot {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background: rgba(153, 204, 255, 0.9);
+            box-shadow: 0 0 6px rgba(153, 204, 255, 0.8);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+
+        .btn:hover .float-dot {
+            opacity: 0.7;
+            animation: floatDot 2.5s ease-in-out infinite;
+        }
+
+        .btn .float-dot:nth-child(1) { top: 15%; left: 10%; animation-delay: 0s; }
+        .btn .float-dot:nth-child(2) { top: 75%; left: 85%; animation-delay: 0.4s; }
+        .btn .float-dot:nth-child(3) { top: 20%; left: 90%; animation-delay: 0.8s; }
+        .btn .float-dot:nth-child(4) { top: 80%; left: 15%; animation-delay: 1.2s; }
+
+        @keyframes floatDot {
+            0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.7; }
+            50% { transform: translate(4px, -8px) scale(1.3); opacity: 0.3; }
+        }
+
+        /* ===== АДАПТАЦИЯ ===== */
+        @media (min-width: 1920px) {
+            .about-card-wrap { max-width: 840px; }
+            .about-card-inner { padding: 56px 52px; }
+            .about-card p { font-size: 1.2rem; }
+            .links-panel { max-width: 900px; }
+            .btn { padding: 28px 32px; }
+            .lang-switch { top: 32px; right: 32px; }
+        }
+
+        @media (min-width: 2560px) {
+            .about-card-wrap { max-width: 960px; }
+            .about-card-inner { padding: 64px 60px; }
+            .about-card p { font-size: 1.35rem; }
+            .links-panel { max-width: 1040px; }
+            .btn { padding: 32px 36px; font-size: 1.3rem; }
+            .btn i { font-size: 1.7rem; }
+        }
+
         @media (max-width: 1024px) {
-            .glass-card {
-                padding: 14px;
-                max-width: 550px;
-                border-radius: 28px;
-                min-height: 680px;
-            }
-            .header-block {
-                border-radius: 18px;
-                padding: 14px;
-            }
-            .header-block h1 {
-                font-size: 2rem;
-            }
-            .info-block {
-                border-radius: 18px;
-                padding: 14px;
-            }
-            .info-block p {
-                font-size: 1rem;
-            }
-            .buttons-block {
-                border-radius: 18px;
-                padding: 14px;
-            }
-            .buttons-container {
-                gap: 14px;
-                padding-bottom: 0;
-            }
-            .btn {
-                border-radius: 12px;
-                padding: 12px 18px;
-                font-size: 1rem;
-            }
+            .lang-switch { top: 20px; right: 20px; }
+            .about-card-wrap { max-width: 640px; }
+            .about-card-inner { padding: 36px 32px; }
+            .about-card p { font-size: 1rem; }
+            .links-panel { max-width: 680px; }
+        }
+
+        @media (max-width: 900px) {
+            .about-card-wrap { max-width: 600px; }
+            .about-card-inner { padding: 32px 28px; border-radius: 28px; }
+            .about-card,
+            .about-card::before,
+            .about-card::after { border-radius: 30px; }
+            .about-card p { font-size: 0.98rem; margin-bottom: 16px; }
         }
 
         @media (max-width: 768px) {
-            .glass-card {
-                padding: 12px;
-                max-width: 450px;
-                border-radius: 24px;
-                min-height: auto;
-                max-height: none;
-                height: auto;
+            html::-webkit-scrollbar,
+            body::-webkit-scrollbar,
+            ::-webkit-scrollbar { width: 12px; }
+            html, body { scrollbar-width: auto; }
+
+            .lang-switch {
+                top: 16px;
+                right: 16px;
+                padding: 3px;
             }
-            .header-block {
-                border-radius: 16px;
-                padding: 12px;
+            .lang-btn {
+                padding: 6px 14px;
+                font-size: 0.72rem;
+                min-width: 46px;
             }
-            .header-block h1 {
-                font-size: 1.7rem;
-            }
-            .info-block {
-                flex: none;
-                min-height: auto;
-            }
-            .info-block p {
-                font-size: 0.95rem;
-            }
-            .buttons-block {
-                border-radius: 16px;
-                padding: 12px;
-            }
-            .buttons-container {
-                gap: 12px;
-                padding-bottom: 0;
-            }
-            .btn {
-                border-radius: 10px;
-                padding: 11px 16px;
-                font-size: 0.95rem;
-            }
+            .about-card-wrap { max-width: 100%; }
+            .about-card-inner { padding: 28px 22px; }
+            .about-card p { font-size: 0.95rem; line-height: 1.7; margin-bottom: 14px; }
+            .links-panel { flex-direction: column; gap: 14px; max-width: 100%; }
+            .btn { padding: 18px 22px; font-size: 1rem; border-radius: 18px; }
+            .btn i { font-size: 1.2rem; }
+            .btn::before,
+            .btn::after { border-radius: 18px; }
+            .links-subtitle { margin-bottom: 32px; }
         }
 
         @media (max-width: 480px) {
-            .wrapper {
-                padding: 15px;
-                min-height: auto;
-                height: auto;
-            }
-            .glass-card {
-                padding: 10px;
-                max-width: 100%;
-                border-radius: 20px;
-                height: auto;
-                min-height: auto;
-                gap: 10px;
-            }
-            .header-block {
-                border-radius: 14px;
-                padding: 10px;
-            }
-            .header-block h1 {
-                font-size: 1.4rem;
-            }
-            .info-block {
-                border-radius: 14px;
-                padding: 10px;
-            }
-            .info-block p {
-                font-size: 0.9rem;
-            }
-            .buttons-block {
-                border-radius: 14px;
-                padding: 10px;
-            }
-            .buttons-container {
-                flex-direction: column;
-                gap: 10px;
-                padding-bottom: 0;
-            }
-            .btn {
-                border-radius: 10px;
-                padding: 12px 16px;
-                font-size: 1rem;
-            }
-            .floater {
-                display: none;
-            }
+            html::-webkit-scrollbar,
+            body::-webkit-scrollbar,
+            ::-webkit-scrollbar { width: 10px; }
+
+            .lang-switch { top: 12px; right: 12px; }
+            .lang-btn { padding: 5px 12px; font-size: 0.68rem; min-width: 42px; }
+            .hero { padding: 16px; }
+            .hero-title { letter-spacing: -0.5px; }
+            .hero-subtitle { margin-top: 14px; letter-spacing: 5px; }
+            .scroll-hint { bottom: 24px; font-size: 0.6rem; }
+            .about { padding: 14px; }
+            .about-card-inner { padding: 22px 18px; }
+            .about-card,
+            .about-card::before,
+            .about-card::after { border-radius: 22px; }
+            .about-card-inner { border-radius: 20px; }
+            .about-card p { font-size: 0.9rem; line-height: 1.65; margin-bottom: 12px; }
+            .links { padding: 14px; }
+            .links-subtitle { margin-bottom: 26px; }
+            .btn { padding: 16px 18px; font-size: 0.95rem; }
+            .btn i { font-size: 1.1rem; }
+            .btn .float-dot { display: none; }
+            .comet-tail { width: 70px; height: 4px; }
+            .comet-core { width: 10px; height: 10px; }
+            .cursor-glow { display: none; }
         }
 
         @media (max-width: 360px) {
-            .glass-card {
-                padding: 8px;
-                border-radius: 16px;
-                height: auto;
-                min-height: auto;
-                gap: 8px;
+            html::-webkit-scrollbar,
+            body::-webkit-scrollbar,
+            ::-webkit-scrollbar { width: 8px; }
+
+            .lang-switch { top: 10px; right: 10px; padding: 2px; }
+            .lang-btn { padding: 4px 10px; font-size: 0.62rem; min-width: 38px; letter-spacing: 0.5px; }
+            .hero-title { font-size: clamp(1.6rem, 9vw, 2.4rem); }
+            .hero-subtitle { font-size: 0.65rem; letter-spacing: 4px; margin-top: 12px; }
+            .scroll-hint { bottom: 18px; font-size: 0.55rem; letter-spacing: 2px; }
+            .about-card-inner { padding: 18px 14px; }
+            .about-card,
+            .about-card::before,
+            .about-card::after { border-radius: 18px; }
+            .about-card-inner { border-radius: 16px; }
+            .about-card p { font-size: 0.82rem; line-height: 1.6; margin-bottom: 10px; }
+            .links-title { margin-bottom: 8px; }
+            .links-subtitle { margin-bottom: 20px; letter-spacing: 3px; }
+            .btn { padding: 14px 16px; font-size: 0.88rem; border-radius: 14px; gap: 10px; }
+            .btn i { font-size: 1rem; }
+            .btn::before,
+            .btn::after { border-radius: 14px; }
+            .comet-tail { width: 50px; }
+        }
+
+        @media (max-height: 500px) and (orientation: landscape) {
+            .hero { min-height: 100vh; padding: 12px; }
+            .hero-title { font-size: clamp(1.5rem, 5vh, 2.5rem); }
+            .hero-subtitle { margin-top: 8px; font-size: 0.7rem; letter-spacing: 3px; }
+            .scroll-hint { bottom: 10px; font-size: 0.55rem; }
+            .scroll-hint i { font-size: 0.7rem; }
+            .about { padding: 12px; }
+            .about-card-inner { padding: 20px 22px; }
+            .about-card p { font-size: 0.85rem; margin-bottom: 10px; line-height: 1.6; }
+            .links { padding: 12px; }
+            .links-title { font-size: 1.4rem; margin-bottom: 6px; }
+            .links-subtitle { margin-bottom: 16px; font-size: 0.65rem; }
+            .links-panel { flex-direction: row; gap: 14px; }
+            .btn { padding: 14px 18px; font-size: 0.9rem; }
+            .lang-switch { top: 10px; right: 10px; }
+            .lang-btn { padding: 4px 10px; font-size: 0.68rem; }
+        }
+
+        @media (min-aspect-ratio: 9/20) and (max-width: 500px) {
+            .hero-title { font-size: clamp(1.8rem, 10vw, 3rem); }
+            .about-card-inner { padding: 26px 20px; }
+            .about-card p { font-size: 0.92rem; }
+        }
+
+        @media (hover: none) and (pointer: coarse) {
+            .about-card:hover { background: rgba(255, 255, 255, 0.04); box-shadow: none; transform: none; }
+            .about-card:hover::after { opacity: 0; animation: none; }
+            .about-card:hover .about-card-inner::before { opacity: 0; }
+            .about-card:hover .about-card-inner::after { left: -100%; }
+            .btn:hover { background: rgba(255, 255, 255, 0.04); box-shadow: none; transform: none; }
+            .btn:hover::after { opacity: 0; animation: none; }
+            .btn:hover .shine { left: -100%; }
+            .btn:hover i { transform: none; }
+            .btn:hover .float-dot { opacity: 0; animation: none; }
+            .btn:active { transform: scale(0.97); background: rgba(255, 255, 255, 0.1); }
+            .about-card:active { transform: scale(0.99); }
+            .cursor-glow { display: none; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
             }
-            .header-block {
-                border-radius: 12px;
-                padding: 8px;
-            }
-            .header-block h1 {
-                font-size: 1.2rem;
-            }
-            .info-block {
-                border-radius: 12px;
-                padding: 8px;
-            }
-            .info-block p {
-                font-size: 0.85rem;
-            }
-            .buttons-block {
-                border-radius: 12px;
-                padding: 8px;
-            }
-            .buttons-container {
-                gap: 8px;
-                padding-bottom: 0;
-            }
-            .btn {
-                border-radius: 8px;
-                padding: 11px 14px;
-                font-size: 0.9rem;
-            }
+            .comet { display: none; }
+            .cursor-glow { display: none; }
         }
     </style>
 </head>
 <body>
-    <div class="aurora-container">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-        <div class="blob blob-4"></div>
+    <!-- Переключатель языка с ездящим роликом -->
+    <div class="lang-switch" id="lang-switch" data-active="en">
+        <div class="lang-slider" id="lang-slider"></div>
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ru">RU</button>
     </div>
-    <div class="floater triangle-left-1">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <div class="space-bg" id="space-bg">
+        <div class="nebula nebula-1" id="nebula-1"></div>
+        <div class="nebula nebula-2" id="nebula-2"></div>
+        <div class="nebula nebula-3" id="nebula-3"></div>
+        <div class="star-layer" id="layer-far"></div>
+        <div class="star-layer" id="layer-mid"></div>
+        <div class="star-layer" id="layer-near"></div>
+        <div class="vignette" id="vignette"></div>
     </div>
-    <div class="floater triangle-left-2">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
-    </div>
-    <div class="floater triangle-left-3">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
-    </div>
-    <div class="floater triangle-right-1">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
-    </div>
-    <div class="floater triangle-right-2">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
-    </div>
-    <div class="floater triangle-right-3">
-        <div class="rotator">
-            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50 8 Q54 8 56 12 L88 72 Q90 76 87 79 Q85 81 82 81 L18 81 Q15 81 13 79 Q10 76 12 72 L44 12 Q46 8 50 8 Z" 
-                    fill="rgba(255, 255, 255, 0.3)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2" stroke-linejoin="round"/>
-            </svg>
-        </div>
-    </div>
-    <div class="wrapper">
-        <main class="glass-card">
-            <div class="header-block">
-                <h1>
-                    <span>Replay</span>
-                    <div class="logo-container">
-                        <img src="Arrow.png" class="header-logo">
-                        <img src="Play.png" class="logo-inner">
-                    </div>
-                    <span>StudioZ</span>
-                </h1>
+
+    <div class="content">
+        <section class="hero" id="hero">
+            <h1 class="hero-title">Lost Space</h1>
+            <p class="hero-subtitle" data-i18n="subtitle">Upcoming Game</p>
+            <div class="scroll-hint" id="scroll-hint">
+                <span data-i18n="scroll">Scroll</span>
+                <i class="fa-solid fa-chevron-down"></i>
             </div>
-            <div class="info-block" id="info-text"></div>
-            <div class="buttons-block">
-                <div class="buttons-container">
-                    <button class="btn" id="btn-max">
+        </section>
+
+        <section class="about" id="about">
+            <div class="about-card-wrap" id="about-card-wrap">
+                <div class="about-card" id="about-card">
+                    <div class="about-card-inner">
+                        <div id="info-text"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="links" id="links">
+            <div class="links-inner" id="links-inner">
+                <h2 class="links-title" data-i18n="linksTitle">Join the Community</h2>
+                <p class="links-subtitle" data-i18n="linksSubtitle">Follow our channels</p>
+                <div class="links-panel">
+                    <button class="btn btn-max" id="btn-max">
+                        <span class="shine"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <i class="fa-solid fa-comment-dots"></i>
                         <span>MAX</span>
                     </button>
-                    <button class="btn" id="btn-tg">
+                    <button class="btn btn-tg" id="btn-tg">
+                        <span class="shine"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <span class="float-dot"></span>
+                        <i class="fa-brands fa-telegram"></i>
                         <span>Telegram</span>
                     </button>
                 </div>
             </div>
-        </main>
+        </section>
     </div>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const btnMax = document.getElementById('btn-max');
-            const btnTG = document.getElementById('btn-tg');
 
-            btnMax.addEventListener('click', function() {
-                window.open('https://max.ru/channel_ReplayStudioZ', '_blank');
+    <script>
+        (function() {
+            const spaceBg = document.getElementById('space-bg');
+            const layerFar = document.getElementById('layer-far');
+            const layerMid = document.getElementById('layer-mid');
+            const layerNear = document.getElementById('layer-near');
+            const vignette = document.getElementById('vignette');
+            const nebula1 = document.getElementById('nebula-1');
+            const nebula2 = document.getElementById('nebula-2');
+            const nebula3 = document.getElementById('nebula-3');
+            const cursorGlow = document.getElementById('cursor-glow');
+            const langSwitch = document.getElementById('lang-switch');
+
+            // ===== ЯЗЫК =====
+            const translations = {
+                en: {
+                    subtitle: 'Upcoming Game',
+                    scroll: 'Scroll',
+                    linksTitle: 'Join the Community',
+                    linksSubtitle: 'Follow our channels',
+                    info: `
+                        <p>This website is currently in a holding state, as our game project is in active development.</p>
+                        <p>All up-to-date information regarding our progress, official announcements, technical updates, and major news will be promptly shared via our Telegram and MAX channels. We use these social media platforms as our primary source of communication.</p>
+                        <p>Follow our official channels to keep up with the story of the project's creation from the very beginning! Every member matters to us, so come join us and become a part of our story even before the official release!</p>
+                        <p>For your convenience, links to the channels can be found just below. Thank you all in advance for your support and interest in our work! :D</p>
+                    `
+                },
+                ru: {
+                    subtitle: 'Будущая игра',
+                    scroll: 'Прокрутить',
+                    linksTitle: 'Присоединяйся к сообществу',
+                    linksSubtitle: 'Следи за нашими каналами',
+                    info: `
+                        <p>Этот сайт находится в режиме ожидания, так как наш игровой проект находится в активной разработке.</p>
+                        <p>Вся актуальная информация о нашем прогрессе, официальные анонсы, технические обновления и важные новости будут оперативно публиковаться в наших каналах Telegram и MAX. Мы используем эти платформы как основные.</p>
+                        <p>Следите за нашими официальными каналами, чтобы следить за историей создания проекта с самого начала! Каждый участник важен для нас, поэтому присоединяйтесь к нам и станьте частью нашей истории еще до официального релиза!</p>
+                        <p>Для вашего удобства ссылки на каналы находятся чуть ниже. Заранее спасибо всем за поддержку и интерес к нашей работе! :D</p>
+                    `
+                }
+            };
+
+            let currentLang = 'en';
+
+            function applyLang(lang) {
+                const t = translations[lang];
+                if (!t) return;
+
+                document.querySelectorAll('[data-i18n]').forEach(function(el) {
+                    const key = el.getAttribute('data-i18n');
+                    if (t[key]) {
+                        el.textContent = t[key];
+                    }
+                });
+
+                const infoBlock = document.getElementById('info-text');
+                if (infoBlock) {
+                    infoBlock.innerHTML = t.info;
+                }
+
+                document.documentElement.lang = lang;
+
+                langSwitch.setAttribute('data-active', lang);
+                document.querySelectorAll('.lang-btn').forEach(function(btn) {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+
+                currentLang = lang;
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    const lang = btn.getAttribute('data-lang');
+                    if (lang !== currentLang) {
+                        applyLang(lang);
+                    }
+                });
             });
 
-            btnTG.addEventListener('click', function() {
+            applyLang('en');
+
+            // ===== СВЕЧЕНИЕ КУРСОРА =====
+            let mouseX = window.innerWidth / 2;
+            let mouseY = window.innerHeight / 2;
+            let glowX = mouseX;
+            let glowY = mouseY;
+
+            document.addEventListener('mousemove', function(e) {
+                mouseX = e.clientX;
+                mouseY = e.clientY;
+                cursorGlow.classList.add('active');
+            });
+
+            document.addEventListener('mouseleave', function() {
+                cursorGlow.classList.remove('active');
+            });
+
+            function animateGlow() {
+                glowX += (mouseX - glowX) * 0.15;
+                glowY += (mouseY - glowY) * 0.15;
+                cursorGlow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
+                requestAnimationFrame(animateGlow);
+            }
+            animateGlow();
+
+            // ===== ЗВЁЗДЫ =====
+            const isMobile = window.innerWidth < 768;
+
+            const LAYERS = [
+                { el: layerFar,  count: isMobile ? 80 : 180, speed: 0.15, sizeMin: 1,   sizeMax: 2.5, opacityMin: 0.3, opacityMax: 0.6 },
+                { el: layerMid,  count: isMobile ? 50 : 120, speed: 0.35, sizeMin: 1.5, sizeMax: 4,   opacityMin: 0.5, opacityMax: 0.85 },
+                { el: layerNear, count: isMobile ? 25 : 70,  speed: 0.7,  sizeMin: 2.5, sizeMax: 6,   opacityMin: 0.7, opacityMax: 1.0 },
+            ];
+
+            const STAR_COLORS = [
+                '#ffffff', '#cce6ff', '#99ccff', '#e6ccff', '#ffccff', '#aaddff', '#ffddaa',
+            ];
+
+            function buildStar(layer) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+
+                const size = layer.sizeMin + Math.random() * (layer.sizeMax - layer.sizeMin);
+                const color = STAR_COLORS[Math.floor(Math.random() * STAR_COLORS.length)];
+                const baseOpacity = layer.opacityMin + Math.random() * (layer.opacityMax - layer.opacityMin);
+
+                let glow;
+                if (size > 4) {
+                    glow = `0 0 ${size * 1.5}px #fff, 0 0 ${size * 3}px ${color}, 0 0 ${size * 5}px ${color}`;
+                } else if (size > 2.5) {
+                    glow = `0 0 ${size * 2}px ${color}, 0 0 ${size * 4}px ${color}`;
+                } else {
+                    glow = `0 0 ${size * 2}px ${color}`;
+                }
+
+                star.style.left = (Math.random() * 100) + '%';
+                star.style.top = (Math.random() * 100) + '%';
+                star.style.width = size + 'px';
+                star.style.height = size + 'px';
+                star.style.background = color;
+                star.style.boxShadow = glow;
+                star.style.setProperty('--base-opacity', baseOpacity);
+                star.style.opacity = baseOpacity;
+
+                if (Math.random() < 0.7) {
+                    const duration = 2 + Math.random() * 4;
+                    const delay = Math.random() * 5;
+                    star.style.animation = `twinkle ${duration}s ease-in-out ${delay}s infinite`;
+                }
+
+                if (size > 3.5 && Math.random() < 0.5) {
+                    const duration = 3 + Math.random() * 4;
+                    const delay = Math.random() * 3;
+                    star.style.animation += `, pulse ${duration}s ease-in-out ${delay}s infinite`;
+                }
+
+                return star;
+            }
+
+            function createLayerStars() {
+                LAYERS.forEach(function(layer) {
+                    const fragment = document.createDocumentFragment();
+                    for (let i = 0; i < layer.count; i++) {
+                        fragment.appendChild(buildStar(layer));
+                    }
+                    layer.el.appendChild(fragment);
+                });
+            }
+
+            createLayerStars();
+
+            // ===== ПАРАЛЛАКС =====
+            let ticking = false;
+
+            function updateParallax() {
+                const scrollY = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const depth = docHeight > 0 ? Math.min(scrollY / docHeight, 1) : 0;
+                ticking = false;
+
+                LAYERS.forEach(function(layer) {
+                    const offset = scrollY * layer.speed;
+                    layer.el.style.transform = `translateY(${offset}px)`;
+                });
+
+                vignette.style.opacity = (0.4 + depth * 0.5).toFixed(2);
+
+                nebula1.style.transform = `translateY(${scrollY * 0.08}px) scale(${1 + depth * 0.2})`;
+                nebula2.style.transform = `translateY(${-scrollY * 0.05}px) scale(${1 + depth * 0.15})`;
+                nebula3.style.transform = `translateY(${scrollY * 0.1}px) scale(${1 + depth * 0.25})`;
+
+                nebula1.style.opacity = (0.3 + depth * 0.4).toFixed(2);
+                nebula2.style.opacity = (0.3 + depth * 0.35).toFixed(2);
+                nebula3.style.opacity = (0.3 + depth * 0.45).toFixed(2);
+            }
+
+            window.addEventListener('scroll', function() {
+                if (!ticking) {
+                    window.requestAnimationFrame(updateParallax);
+                    ticking = true;
+                }
+            }, { passive: true });
+
+            // ===== ЭФФЕКТ УХОДА ЗА ГРАНИЦЫ ЭКРАНА =====
+            const heroTitle = document.querySelector('.hero-title');
+            const heroSubtitle = document.querySelector('.hero-subtitle');
+            const scrollHint = document.querySelector('.scroll-hint');
+            const hero = document.getElementById('hero');
+            const aboutCardWrap = document.getElementById('about-card-wrap');
+            const aboutSection = document.getElementById('about');
+            const linksInner = document.getElementById('links-inner');
+            const linksSection = document.getElementById('links');
+
+            let animTicking = false;
+
+            function easeInOutCubic(t) {
+                return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+            }
+
+            function updateSectionAnimations() {
+                const scrollY = window.scrollY;
+                const vh = window.innerHeight;
+                animTicking = false;
+
+                const heroProgress = Math.min(scrollY / vh, 1);
+                const heroOut = easeInOutCubic(Math.min(heroProgress * 1.2, 1));
+
+                heroTitle.style.transform = `translateY(${-heroOut * 140}px) scale(${1 - heroOut * 0.08})`;
+                heroTitle.style.opacity = Math.max(0, 1 - heroOut * 1.3);
+
+                heroSubtitle.style.transform = `translateY(${-heroOut * 90}px)`;
+                heroSubtitle.style.opacity = Math.max(0, 1 - heroOut * 1.6);
+
+                scrollHint.style.opacity = Math.max(0, 1 - heroProgress * 3);
+
+                const aboutRect = aboutSection.getBoundingClientRect();
+                const aboutCenter = aboutRect.top + aboutRect.height / 2;
+                const aboutProgress = (vh / 2 - aboutCenter) / (vh * 0.9);
+
+                if (aboutProgress > 0) {
+                    const out = easeInOutCubic(Math.min(aboutProgress, 1));
+                    aboutCardWrap.style.transform = `translateY(${out * 100}px) scale(${1 - out * 0.06})`;
+                    aboutCardWrap.style.opacity = Math.max(0, 1 - out * 1.2);
+                } else if (aboutProgress < -0.35) {
+                    const inProgress = easeInOutCubic(Math.min((-aboutProgress - 0.35) / 0.65, 1));
+                    aboutCardWrap.style.transform = `translateY(${inProgress * 60}px) scale(${1 - inProgress * 0.03})`;
+                    aboutCardWrap.style.opacity = Math.max(0, 1 - inProgress * 1.1);
+                } else {
+                    aboutCardWrap.style.transform = '';
+                    aboutCardWrap.style.opacity = '';
+                }
+
+                const linksRect = linksSection.getBoundingClientRect();
+                const linksCenter = linksRect.top + linksRect.height / 2;
+                const linksProgress = (vh / 2 - linksCenter) / (vh * 0.85);
+
+                if (linksProgress > 0) {
+                    const out = easeInOutCubic(Math.min(linksProgress, 1));
+                    linksInner.style.transform = `translateY(${-out * 90}px) scale(${1 - out * 0.05})`;
+                    linksInner.style.opacity = Math.max(0, 1 - out * 1.1);
+                } else if (linksProgress < -0.35) {
+                    const inProgress = easeInOutCubic(Math.min((-linksProgress - 0.35) / 0.65, 1));
+                    linksInner.style.transform = `translateY(${inProgress * 70}px) scale(${1 - inProgress * 0.03})`;
+                    linksInner.style.opacity = Math.max(0, 1 - inProgress * 1.1);
+                } else {
+                    linksInner.style.transform = '';
+                    linksInner.style.opacity = '';
+                }
+            }
+
+            window.addEventListener('scroll', function() {
+                if (!animTicking) {
+                    window.requestAnimationFrame(updateSectionAnimations);
+                    animTicking = true;
+                }
+            }, { passive: true });
+
+            updateSectionAnimations();
+
+            // ===== ПОЯВЛЕНИЕ БЛОКОВ =====
+            const aboutCard = document.getElementById('about-card');
+            const linksSectionEl = document.getElementById('links');
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        if (entry.target === aboutCard) aboutCard.classList.add('visible');
+                        if (entry.target === linksSectionEl) linksSectionEl.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            observer.observe(aboutCard);
+            observer.observe(linksSectionEl);
+
+            // ===== КЛИК ПО ПОДСКАЗКЕ =====
+            document.getElementById('scroll-hint').addEventListener('click', function() {
+                document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            // ===== КНОПКИ — ОБНОВЛЁННЫЕ ССЫЛКИ =====
+            document.getElementById('btn-max').addEventListener('click', function() {
+                window.open('https://www.max.ru/channel_ReplayStudioZ', '_blank');
+            });
+
+            document.getElementById('btn-tg').addEventListener('click', function() {
                 window.open('https://t.me/ReplayStudioZ', '_blank');
             });
 
-            const infoBlock = document.getElementById('info-text');
+            // ===== МЯГКИЙ 3D-НАКЛОН =====
+            const hasHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-            const textRU = `
-                <p>Этот сайт находится в режиме ожидания, так как наш игровой проект находится в активной разработке.</p>
-                <p>Вся актуальная информация о нашем прогрессе, официальные анонсы, технические обновления и важные новости будут оперативно публиковаться в наших каналах Telegram и MAX. Мы используем эти платформы как основные.</p>
-                <p>Следите за нашими официальными каналами, чтобы следить за историей создания проекта с самого начала! Каждый участник важен для нас, поэтому присоединяйтесь к нам и станьте частью нашей истории еще до официального релиза!</p>
-                <p>Для вашего удобства ссылки на каналы находятся чуть ниже. Заранее спасибо всем за поддержку и интерес к нашей работе! :D</p>
-            `;
+            if (hasHover) {
+                document.querySelectorAll('.btn').forEach(function(btn) {
+                    btn.addEventListener('mousemove', function(e) {
+                        const rect = btn.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        const cx = rect.width / 2;
+                        const cy = rect.height / 2;
+                        const rotateX = ((y - cy) / cy) * -5;
+                        const rotateY = ((x - cx) / cx) * 5;
+                        btn.style.transform = `translateY(-4px) perspective(600px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                    });
 
-            const textEN = `
-                <p>This website is currently in a holding state, as our game project is in active development.</p>
-                <p>All up-to-date information regarding our progress, official announcements, technical updates, and major news will be promptly shared via our Telegram and MAX channels. We use these social media platforms as our primary source of communication.</p>
-                <p>Follow our official channels to keep up with the story of the project's creation from the very beginning! Every member matters to us, so come join us and become a part of our story even before the official release!</p>
-                <p>For your convenience, links to the channels can be found just below. Thank you all in advance for your support and interest in our work! :D</p>
-            `;
+                    btn.addEventListener('mouseleave', function() {
+                        btn.style.transform = '';
+                    });
+                });
 
-            function applyText(isRu) {
-                infoBlock.innerHTML = isRu ? textRU : textEN;
+                if (aboutCard) {
+                    aboutCard.addEventListener('mousemove', function(e) {
+                        const rect = aboutCard.getBoundingClientRect();
+                        const x = e.clientX - rect.left;
+                        const y = e.clientY - rect.top;
+                        const cx = rect.width / 2;
+                        const cy = rect.height / 2;
+                        const rotateX = ((y - cy) / cy) * -3;
+                        const rotateY = ((x - cx) / cx) * 3;
+                        aboutCard.style.transform = `perspective(1200px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+                    });
+
+                    aboutCard.addEventListener('mouseleave', function() {
+                        aboutCard.style.transform = '';
+                    });
+                }
             }
 
-            applyText(false);
+            // ===== РЕСАЙЗ =====
+            let resizeTimer;
+            let lastWidth = window.innerWidth;
 
-            const browserIsRu = navigator.language.toLowerCase().startsWith('ru');
-            applyText(browserIsRu);
+            window.addEventListener('resize', function() {
+                clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(function() {
+                    if (Math.abs(window.innerWidth - lastWidth) > 50) {
+                        lastWidth = window.innerWidth;
 
-            fetch('https://ipapi.co/json/')
-                .then(response => response.json())
-                .then(data => {
-                    if (data.country_code === 'RU') {
-                        applyText(true);
-                    } else if (!browserIsRu) {
-                        applyText(false)
+                        LAYERS.forEach(function(layer) {
+                            layer.el.innerHTML = '';
+                        });
+
+                        const mobile = window.innerWidth < 768;
+                        LAYERS[0].count = mobile ? 80 : 180;
+                        LAYERS[1].count = mobile ? 50 : 120;
+                        LAYERS[2].count = mobile ? 25 : 70;
+
+                        createLayerStars();
                     }
-                })
-                .catch(() => {
-                })
-        });
+                }, 300);
+            });
+
+            // ===== КОМЕТЫ =====
+            const COMET_COLORS = ['#99ccff', '#e6ccff', '#ffccff', '#aaddff', '#ffddaa'];
+
+            function spawnComet() {
+                if (document.querySelectorAll('.comet').length >= 3) return;
+
+                const comet = document.createElement('div');
+                comet.classList.add('comet');
+
+                const tail = document.createElement('div');
+                tail.classList.add('comet-tail');
+                comet.appendChild(tail);
+
+                const core = document.createElement('div');
+                core.classList.add('comet-core');
+                comet.appendChild(core);
+
+                const color = COMET_COLORS[Math.floor(Math.random() * COMET_COLORS.length)];
+                core.style.background = `radial-gradient(circle, #ffffff 0%, ${color} 50%, transparent 100%)`;
+                core.style.boxShadow = `0 0 20px ${color}, 0 0 40px ${color}, 0 0 60px ${color}aa`;
+                tail.style.background = `linear-gradient(90deg, ${color}cc 0%, ${color}55 40%, transparent 100%)`;
+
+                const startSide = Math.random();
+                let startX, startY, endX, endY, angle;
+
+                if (startSide < 0.5) {
+                    startX = Math.random() * window.innerWidth * 0.6 - window.innerWidth * 0.1;
+                    startY = -60;
+                    const dir = Math.random() < 0.5 ? 1 : -1;
+                    endX = startX + dir * (window.innerWidth * 0.5 + Math.random() * 300);
+                    endY = window.innerHeight + 100;
+                    angle = Math.atan2(endY - startY, endX - startX) * (180 / Math.PI);
+                } else {
+                    const fromLeft = Math.random() < 0.5;
+                    startX = fromLeft ? -60 : window.innerWidth + 60;
+                    startY = Math.random() * window.innerHeight * 0.5;
+                    endX = fromLeft ? window.innerWidth + 100 : -100;
+                    endY = startY + window.innerHeight * 0.7 + Math.random() * 200;
+                    angle = Math.atan2(endY - startY, endX - startX) * (180 / Math.PI);
+                }
+
+                tail.style.transform = `translate(0, -50%) rotate(${angle + 180}deg)`;
+
+                comet.style.left = startX + 'px';
+                comet.style.top = startY + 'px';
+
+                document.body.appendChild(comet);
+
+                const duration = 2500 + Math.random() * 2000;
+                const startTime = performance.now();
+
+                function fly(now) {
+                    const t = Math.min((now - startTime) / duration, 1);
+                    const curX = startX + (endX - startX) * t;
+                    const curY = startY + (endY - startY) * t;
+
+                    comet.style.transform = `translate(${curX - startX}px, ${curY - startY}px)`;
+                    comet.style.opacity = t > 0.85 ? (1 - (t - 0.85) / 0.15) : 1;
+
+                    if (t < 1) {
+                        comet._raf = requestAnimationFrame(fly);
+                    } else {
+                        comet.remove();
+                    }
+                }
+                comet._raf = requestAnimationFrame(fly);
+
+                comet.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const rect = comet.getBoundingClientRect();
+                    const cx = rect.left + rect.width / 2;
+                    const cy = rect.top + rect.height / 2;
+                    createExplosion(cx, cy);
+                    cancelAnimationFrame(comet._raf);
+                    comet.remove();
+                });
+            }
+
+            function createExplosion(x, y) {
+                const explosion = document.createElement('div');
+                explosion.classList.add('explosion');
+                explosion.style.left = x + 'px';
+                explosion.style.top = y + 'px';
+
+                const core = document.createElement('div');
+                core.classList.add('explosion-core');
+                explosion.appendChild(core);
+
+                const ring = document.createElement('div');
+                ring.classList.add('explosion-ring');
+                explosion.appendChild(ring);
+
+                const particleCount = 12 + Math.floor(Math.random() * 8);
+                const particleColors = ['#ffffff', '#ffddaa', '#ff8844', '#ffcc66', '#99ccff'];
+
+                for (let i = 0; i < particleCount; i++) {
+                    const p = document.createElement('div');
+                    p.classList.add('particle');
+                    const angle = (Math.PI * 2 * i) / particleCount + Math.random() * 0.5;
+                    const dist = 40 + Math.random() * 80;
+                    p.style.setProperty('--px', Math.cos(angle) * dist + 'px');
+                    p.style.setProperty('--py', Math.sin(angle) * dist + 'px');
+                    p.style.background = particleColors[Math.floor(Math.random() * particleColors.length)];
+                    p.style.boxShadow = `0 0 10px ${particleColors[Math.floor(Math.random() * particleColors.length)]}`;
+                    p.style.animationDelay = (Math.random() * 0.1) + 's';
+                    const pSize = 4 + Math.random() * 8;
+                    p.style.width = pSize + 'px';
+                    p.style.height = pSize + 'px';
+                    explosion.appendChild(p);
+                }
+
+                document.body.appendChild(explosion);
+
+                setTimeout(function() {
+                    explosion.remove();
+                }, 1000);
+            }
+
+            function scheduleComet() {
+                const delay = 4000 + Math.random() * 6000;
+                setTimeout(function() {
+                    spawnComet();
+                    scheduleComet();
+                }, delay);
+            }
+
+            setTimeout(function() {
+                spawnComet();
+                scheduleComet();
+            }, 3000);
+        })();
     </script>
 </body>
 </html>
